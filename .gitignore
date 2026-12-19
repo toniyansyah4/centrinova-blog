@@ -15,4 +15,7 @@ yarn-error.log
 /.idea
 /docker/*
 /learn
+!.env.example
+!.env.*.example
+.secrets/
 config.bat
